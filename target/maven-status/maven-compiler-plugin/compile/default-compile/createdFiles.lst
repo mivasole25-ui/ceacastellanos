@@ -1,0 +1,5 @@
+com\ceacastellanos\controller\AprendizController.class
+com\ceacastellanos\repository\AprendizRepository.class
+com\ceacastellanos\CeacastellanosApplication.class
+com\ceacastellanos\model\Aprendiz.class
+com\ceacastellanos\service\AprendizService.class
