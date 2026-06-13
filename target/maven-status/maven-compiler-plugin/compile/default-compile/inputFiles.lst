@@ -1,5 +1,13 @@
 C:\Proyectos\ceacastellanos\src\main\java\com\ceacastellanos\CeacastellanosApplication.java
 C:\Proyectos\ceacastellanos\src\main\java\com\ceacastellanos\controller\AprendizController.java
+C:\Proyectos\ceacastellanos\src\main\java\com\ceacastellanos\controller\CategoriaLicenciaController.java
+C:\Proyectos\ceacastellanos\src\main\java\com\ceacastellanos\controller\InstructorController.java
 C:\Proyectos\ceacastellanos\src\main\java\com\ceacastellanos\model\Aprendiz.java
+C:\Proyectos\ceacastellanos\src\main\java\com\ceacastellanos\model\CategoriaLicencia.java
+C:\Proyectos\ceacastellanos\src\main\java\com\ceacastellanos\model\Instructor.java
 C:\Proyectos\ceacastellanos\src\main\java\com\ceacastellanos\repository\AprendizRepository.java
+C:\Proyectos\ceacastellanos\src\main\java\com\ceacastellanos\repository\CategoriaLicenciaRepository.java
+C:\Proyectos\ceacastellanos\src\main\java\com\ceacastellanos\repository\InstructorRepository.java
 C:\Proyectos\ceacastellanos\src\main\java\com\ceacastellanos\service\AprendizService.java
+C:\Proyectos\ceacastellanos\src\main\java\com\ceacastellanos\service\CategoriaLicenciaService.java
+C:\Proyectos\ceacastellanos\src\main\java\com\ceacastellanos\service\InstructorService.java
