@@ -19,8 +19,24 @@ public class AprendizController {
         return service.listarTodos();
     }
 
+    @GetMapping("/{id}")
+    public Aprendiz buscarPorId(@PathVariable Long id) {
+        return service.buscarPorId(id);
+    }
+
     @PostMapping
     public Aprendiz guardar(@RequestBody Aprendiz aprendiz) {
         return service.guardar(aprendiz);
+    }
+
+    @PutMapping("/{id}")
+    public Aprendiz actualizar(@PathVariable Long id, @RequestBody Aprendiz aprendiz) {
+        aprendiz.setId(id);
+        return service.guardar(aprendiz);
+    }
+
+    @DeleteMapping("/{id}")
+    public void eliminar(@PathVariable Long id) {
+        service.eliminar(id);
     }
 }

@@ -1,11 +1,15 @@
+com\ceacastellanos\model\Aula.class
 com\ceacastellanos\model\Instructor.class
 com\ceacastellanos\service\AprendizService.class
 com\ceacastellanos\controller\AprendizController.class
 com\ceacastellanos\repository\InstructorRepository.class
 com\ceacastellanos\controller\CategoriaLicenciaController.class
+com\ceacastellanos\repository\AulaRepository.class
 com\ceacastellanos\model\Aprendiz.class
 com\ceacastellanos\controller\InstructorController.class
+com\ceacastellanos\service\AulaService.class
 com\ceacastellanos\repository\AprendizRepository.class
+com\ceacastellanos\controller\AulaController.class
 com\ceacastellanos\repository\CategoriaLicenciaRepository.class
 com\ceacastellanos\service\CategoriaLicenciaService.class
 com\ceacastellanos\model\CategoriaLicencia.class
