@@ -7,20 +7,34 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
+/**
+ * Controlador REST para la gestión de instructores.
+ * Permite consultar y registrar instructores del CEA Castellanos.
+ */
 @RestController
 @RequestMapping("/instructores")
 public class InstructorController {
 
+    /**
+     * Inyección del servicio de instructores.
+     */
     @Autowired
     private InstructorService service;
 
-    // Listar instructores
+    /**
+     * Obtiene la lista completa de instructores registrados.
+     * @return Lista de instructores.
+     */
     @GetMapping
     public List<Instructor> listar() {
         return service.listarTodos();
     }
 
-    // Guardar instructor
+    /**
+     * Registra un nuevo instructor en la base de datos.
+     * @param instructor Datos del instructor.
+     * @return Instructor registrado.
+     */
     @PostMapping
     public Instructor guardar(@RequestBody Instructor instructor) {
         return service.guardar(instructor);

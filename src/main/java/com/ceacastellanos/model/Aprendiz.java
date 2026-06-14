@@ -2,17 +2,39 @@ package com.ceacastellanos.model;
 
 import jakarta.persistence.*;
 
+/**
+ * Entidad que representa un aprendiz del CEA Castellanos.
+ * Almacena la información personal de los estudiantes registrados.
+ */
 @Entity
 @Table(name = "aprendices")
 public class Aprendiz {
 
+    /**
+     * Identificador único del aprendiz.
+     */
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
+    /**
+     * Nombre completo del aprendiz.
+     */
     private String nombre;
+
+    /**
+     * Número de documento de identidad.
+     */
     private String documento;
+
+    /**
+     * Correo electrónico del aprendiz.
+     */
     private String correo;
+
+    /**
+     * Número de teléfono de contacto.
+     */
     private String telefono;
 
     public Aprendiz() {
